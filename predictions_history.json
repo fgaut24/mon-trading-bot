@@ -16825,31 +16825,31 @@
     "assets": {
       "MC.PA": {
         "price": NaN,
-        "prob_up": 52.9
+        "prob_up": 61.8
       },
       "RMS.PA": {
         "price": NaN,
-        "prob_up": 47.0
+        "prob_up": 48.7
       },
       "OR.PA": {
         "price": NaN,
-        "prob_up": 46.8
+        "prob_up": 48.8
       },
       "KER.PA": {
         "price": NaN,
-        "prob_up": 36.2
+        "prob_up": 38.8
       },
       "EL.PA": {
         "price": NaN,
-        "prob_up": 50.7
+        "prob_up": 58.8
       },
       "TTE.PA": {
         "price": NaN,
-        "prob_up": 62.7
+        "prob_up": 68.4
       },
       "ENGI.PA": {
         "price": NaN,
-        "prob_up": 61.8
+        "prob_up": 62.1
       },
       "AIR.PA": {
         "price": NaN,
@@ -16857,155 +16857,155 @@
       },
       "SAF.PA": {
         "price": NaN,
-        "prob_up": 80.4
+        "prob_up": 72.9
       },
       "HO.PA": {
         "price": NaN,
-        "prob_up": 59.3
+        "prob_up": 60.6
       },
       "DG.PA": {
         "price": NaN,
-        "prob_up": 52.1
+        "prob_up": 55.5
       },
       "LR.PA": {
         "price": NaN,
-        "prob_up": 72.9
+        "prob_up": 69.8
       },
       "SU.PA": {
         "price": NaN,
-        "prob_up": 38.6
+        "prob_up": 36.6
       },
       "SGO.PA": {
         "price": NaN,
-        "prob_up": 41.1
+        "prob_up": 38.2
       },
       "ALO.PA": {
         "price": NaN,
-        "prob_up": 37.5
+        "prob_up": 43.8
       },
       "FGR.PA": {
         "price": NaN,
-        "prob_up": 48.9
+        "prob_up": 55.7
       },
       "RNO.PA": {
         "price": NaN,
-        "prob_up": 66.8
+        "prob_up": 62.6
       },
       "STLAM.MI": {
         "price": NaN,
-        "prob_up": 11.5
+        "prob_up": 14.0
       },
       "MT.AS": {
         "price": NaN,
-        "prob_up": 78.7
+        "prob_up": 73.1
       },
       "ML.PA": {
         "price": NaN,
-        "prob_up": 87.9
+        "prob_up": 84.7
       },
       "BNP.PA": {
         "price": NaN,
-        "prob_up": 73.6
+        "prob_up": 78.1
       },
       "ACA.PA": {
         "price": NaN,
-        "prob_up": 67.5
+        "prob_up": 70.9
       },
       "GLE.PA": {
         "price": NaN,
-        "prob_up": 37.1
+        "prob_up": 38.3
       },
       "CS.PA": {
         "price": NaN,
-        "prob_up": 63.3
+        "prob_up": 60.4
       },
       "SAN.PA": {
         "price": NaN,
-        "prob_up": 33.0
+        "prob_up": 30.6
       },
       "AI.PA": {
         "price": NaN,
-        "prob_up": 52.9
+        "prob_up": 54.6
       },
       "BIM.PA": {
         "price": NaN,
-        "prob_up": 30.1
+        "prob_up": 26.7
       },
       "VIE.PA": {
         "price": NaN,
-        "prob_up": 80.9
+        "prob_up": 81.1
       },
       "ORA.PA": {
         "price": NaN,
-        "prob_up": 58.4
+        "prob_up": 58.0
       },
       "EN.PA": {
         "price": NaN,
-        "prob_up": 22.7
+        "prob_up": 19.8
       },
       "URW.PA": {
         "price": NaN,
-        "prob_up": 36.6
+        "prob_up": 36.4
       },
       "CAP.PA": {
         "price": NaN,
-        "prob_up": 39.2
+        "prob_up": 35.8
       },
       "DSY.PA": {
         "price": NaN,
-        "prob_up": 74.0
+        "prob_up": 71.5
       },
       "PUB.PA": {
         "price": NaN,
-        "prob_up": 35.2
+        "prob_up": 31.9
       },
       "WLN.PA": {
         "price": NaN,
-        "prob_up": 39.2
+        "prob_up": 41.1
       },
       "BN.PA": {
         "price": NaN,
-        "prob_up": 54.3
+        "prob_up": 56.6
       },
       "CA.PA": {
         "price": NaN,
-        "prob_up": 59.3
+        "prob_up": 60.2
       },
       "RI.PA": {
         "price": NaN,
-        "prob_up": 48.4
+        "prob_up": 47.0
       },
       "VIV.PA": {
         "price": NaN,
-        "prob_up": 45.7
+        "prob_up": 46.2
       },
       "WPEA.PA": {
         "price": NaN,
-        "prob_up": 79.1
+        "prob_up": 91.0
       },
       "CW8.PA": {
         "price": NaN,
-        "prob_up": 81.8
+        "prob_up": 86.3
       },
       "PANX.PA": {
         "price": NaN,
-        "prob_up": 49.1
+        "prob_up": 52.2
       },
       "PSP5.PA": {
         "price": NaN,
-        "prob_up": 67.3
+        "prob_up": 66.5
       },
       "PAEEM.PA": {
         "price": NaN,
-        "prob_up": 44.4
+        "prob_up": 85.0
       },
       "MEUD.PA": {
         "price": NaN,
-        "prob_up": 62.1
+        "prob_up": 57.4
       },
       "CACC.PA": {
         "price": NaN,
-        "prob_up": 57.5
+        "prob_up": 58.8
       }
     }
   }
