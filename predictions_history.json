@@ -1,194 +1,5 @@
 [
   {
-    "date": "2026-08-07",
-    "assets": {
-      "MC.PA": {
-        "price": 480.0,
-        "prob_up": 63.3
-      },
-      "RMS.PA": {
-        "price": 1635.5,
-        "prob_up": 49.9
-      },
-      "OR.PA": {
-        "price": 385.9,
-        "prob_up": 50.7
-      },
-      "KER.PA": {
-        "price": 286.65,
-        "prob_up": 41.4
-      },
-      "EL.PA": {
-        "price": 172.3,
-        "prob_up": 39.9
-      },
-      "TTE.PA": {
-        "price": 74.09,
-        "prob_up": 80.6
-      },
-      "ENGI.PA": {
-        "price": 26.72,
-        "prob_up": 54.8
-      },
-      "AIR.PA": {
-        "price": 213.6,
-        "prob_up": 19.3
-      },
-      "SAF.PA": {
-        "price": 357.4,
-        "prob_up": 33.9
-      },
-      "HO.PA": {
-        "price": 264.8,
-        "prob_up": 23.4
-      },
-      "DG.PA": {
-        "price": 125.35,
-        "prob_up": 66.4
-      },
-      "LR.PA": {
-        "price": 140.2,
-        "prob_up": 91.5
-      },
-      "SU.PA": {
-        "price": 303.7,
-        "prob_up": 29.9
-      },
-      "SGO.PA": {
-        "price": 85.44,
-        "prob_up": 29.1
-      },
-      "ALO.PA": {
-        "price": 16.66,
-        "prob_up": 66.3
-      },
-      "FGR.PA": {
-        "price": 123.55,
-        "prob_up": 56.7
-      },
-      "RNO.PA": {
-        "price": 28.64,
-        "prob_up": 8.1
-      },
-      "STLAM.MI": {
-        "price": 4.789,
-        "prob_up": 31.8
-      },
-      "MT.AS": {
-        "price": 62.98,
-        "prob_up": 76.3
-      },
-      "ML.PA": {
-        "price": 34.56,
-        "prob_up": 54.5
-      },
-      "BNP.PA": {
-        "price": 112.44,
-        "prob_up": 46.4
-      },
-      "ACA.PA": {
-        "price": 19.605,
-        "prob_up": 29.6
-      },
-      "GLE.PA": {
-        "price": 83.92,
-        "prob_up": 49.7
-      },
-      "CS.PA": {
-        "price": 45.05,
-        "prob_up": 47.0
-      },
-      "SAN.PA": {
-        "price": 75.31,
-        "prob_up": 37.4
-      },
-      "AI.PA": {
-        "price": 172.38,
-        "prob_up": 27.4
-      },
-      "BIM.PA": {
-        "price": 72.85,
-        "prob_up": 15.4
-      },
-      "VIE.PA": {
-        "price": 35.19,
-        "prob_up": 65.7
-      },
-      "ORA.PA": {
-        "price": 16.455,
-        "prob_up": 81.2
-      },
-      "EN.PA": {
-        "price": 48.64,
-        "prob_up": 50.0
-      },
-      "URW.PA": {
-        "price": 104.3,
-        "prob_up": 49.2
-      },
-      "CAP.PA": {
-        "price": 109.25,
-        "prob_up": 32.8
-      },
-      "DSY.PA": {
-        "price": 22.25,
-        "prob_up": 16.1
-      },
-      "PUB.PA": {
-        "price": 100.0,
-        "prob_up": 46.0
-      },
-      "WLN.PA": {
-        "price": 12.6,
-        "prob_up": 27.7
-      },
-      "BN.PA": {
-        "price": 68.22,
-        "prob_up": 61.1
-      },
-      "CA.PA": {
-        "price": 15.77,
-        "prob_up": 65.0
-      },
-      "RI.PA": {
-        "price": 70.32,
-        "prob_up": 28.0
-      },
-      "VIV.PA": {
-        "price": 1.72,
-        "prob_up": 28.1
-      },
-      "WPEA.PA": {
-        "price": 7.05,
-        "prob_up": 44.3
-      },
-      "CW8.PA": {
-        "price": 699.77,
-        "prob_up": 39.7
-      },
-      "PANX.PA": {
-        "price": 80.33,
-        "prob_up": 58.0
-      },
-      "PSP5.PA": {
-        "price": 58.91,
-        "prob_up": 37.2
-      },
-      "PAEEM.PA": {
-        "price": 35.055,
-        "prob_up": 44.3
-      },
-      "MEUD.PA": {
-        "price": 325.2,
-        "prob_up": 70.3
-      },
-      "CACC.PA": {
-        "price": 44.18,
-        "prob_up": 24.5
-      }
-    }
-  },
-  {
     "date": "2026-08-10",
     "assets": {
       "MC.PA": {
@@ -17006,6 +16817,195 @@
       "CACC.PA": {
         "price": 41.255,
         "prob_up": 71.8
+      }
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "assets": {
+      "MC.PA": {
+        "price": 368.05,
+        "prob_up": 51.1
+      },
+      "RMS.PA": {
+        "price": 1172.0,
+        "prob_up": 68.6
+      },
+      "OR.PA": {
+        "price": 451.65,
+        "prob_up": 42.2
+      },
+      "KER.PA": {
+        "price": 149.96,
+        "prob_up": 60.9
+      },
+      "EL.PA": {
+        "price": 157.4,
+        "prob_up": 37.7
+      },
+      "TTE.PA": {
+        "price": 76.57,
+        "prob_up": 82.9
+      },
+      "ENGI.PA": {
+        "price": 25.94,
+        "prob_up": 52.8
+      },
+      "AIR.PA": {
+        "price": 199.48,
+        "prob_up": 36.8
+      },
+      "SAF.PA": {
+        "price": 313.2,
+        "prob_up": 52.9
+      },
+      "HO.PA": {
+        "price": 268.7,
+        "prob_up": 10.6
+      },
+      "DG.PA": {
+        "price": 117.4,
+        "prob_up": 23.9
+      },
+      "LR.PA": {
+        "price": 135.85,
+        "prob_up": 50.3
+      },
+      "SU.PA": {
+        "price": 230.8,
+        "prob_up": 82.9
+      },
+      "SGO.PA": {
+        "price": 71.12,
+        "prob_up": 46.2
+      },
+      "ALO.PA": {
+        "price": 8.62,
+        "prob_up": 76.3
+      },
+      "FGR.PA": {
+        "price": 112.35,
+        "prob_up": 20.5
+      },
+      "RNO.PA": {
+        "price": 27.06,
+        "prob_up": 40.4
+      },
+      "STLAM.MI": {
+        "price": 2.697,
+        "prob_up": 61.7
+      },
+      "MT.AS": {
+        "price": 53.4,
+        "prob_up": 62.8
+      },
+      "ML.PA": {
+        "price": 31.88,
+        "prob_up": 80.2
+      },
+      "BNP.PA": {
+        "price": 92.29,
+        "prob_up": 86.0
+      },
+      "ACA.PA": {
+        "price": 15.235,
+        "prob_up": 75.6
+      },
+      "GLE.PA": {
+        "price": 67.37,
+        "prob_up": 41.3
+      },
+      "CS.PA": {
+        "price": 47.01,
+        "prob_up": 63.7
+      },
+      "SAN.PA": {
+        "price": 96.92,
+        "prob_up": 56.8
+      },
+      "AI.PA": {
+        "price": 182.18,
+        "prob_up": 64.1
+      },
+      "BIM.PA": {
+        "price": 93.6,
+        "prob_up": 21.8
+      },
+      "VIE.PA": {
+        "price": 35.86,
+        "prob_up": 69.6
+      },
+      "ORA.PA": {
+        "price": 16.88,
+        "prob_up": 49.9
+      },
+      "EN.PA": {
+        "price": 46.84,
+        "prob_up": 28.3
+      },
+      "URW.PA": {
+        "price": 95.24,
+        "prob_up": 46.1
+      },
+      "CAP.PA": {
+        "price": 127.9,
+        "prob_up": 8.2
+      },
+      "DSY.PA": {
+        "price": 23.43,
+        "prob_up": 45.6
+      },
+      "PUB.PA": {
+        "price": 101.7,
+        "prob_up": 45.2
+      },
+      "WLN.PA": {
+        "price": 10.316,
+        "prob_up": 60.0
+      },
+      "BN.PA": {
+        "price": 65.7,
+        "prob_up": 30.4
+      },
+      "CA.PA": {
+        "price": 13.085,
+        "prob_up": 70.7
+      },
+      "RI.PA": {
+        "price": 68.4,
+        "prob_up": 17.0
+      },
+      "VIV.PA": {
+        "price": 1.649,
+        "prob_up": 36.2
+      },
+      "WPEA.PA": {
+        "price": 7.128,
+        "prob_up": 94.7
+      },
+      "CW8.PA": {
+        "price": 706.88,
+        "prob_up": 97.4
+      },
+      "PANX.PA": {
+        "price": 77.17,
+        "prob_up": 85.5
+      },
+      "PSP5.PA": {
+        "price": 60.17,
+        "prob_up": 74.1
+      },
+      "PAEEM.PA": {
+        "price": 33.725,
+        "prob_up": 70.6
+      },
+      "MEUD.PA": {
+        "price": 318.75,
+        "prob_up": 77.2
+      },
+      "CACC.PA": {
+        "price": 41.665,
+        "prob_up": 55.8
       }
     }
   }
